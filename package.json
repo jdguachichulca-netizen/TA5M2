@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "typescript": "^5.9.3"
-  },
+  }, 
   "scripts": {
     "build": "tsc",
     "banco": "node dist/banco.js",
