@@ -1,5 +1,13 @@
 {
   "dependencies": {
     "typescript": "^5.9.3"
+  }, 
+  "scripts": {
+    "build": "tsc",
+    "banco": "node dist/banco.js",
+    "auto": "node dist/auto.js",
+    "hospital": "node dist/hospital.js",
+    "estudiante": "node dist/estudiante.js",
+    "restaurante": "node dist/restaurante.js"
   }
 }
